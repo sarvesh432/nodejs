@@ -5,8 +5,10 @@
   "main": "index.js",
   "author": "alphasec",
   "license": "MIT",
-   "dependencies": {
+  "engines": {
+    "node": ">=18.0.0"
   },
+  "dependencies": {},
   "scripts": {
     "start": "node index.js"
   }
